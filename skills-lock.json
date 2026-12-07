@@ -1,0 +1,47 @@
+{
+  "skills": {
+    "dotnet-best-practices": {
+      "commit": "8d5f0a6ce22af2bf95525d1a547fc59793f5cf9e",
+      "computedHash": "2e386d6bb04d6e0c706faa8755059d961c57d9319dab2ce19c41d28198cc7be9",
+      "skillPath": "skills/dotnet-best-practices/SKILL.md",
+      "source": "github/awesome-copilot",
+      "sourceType": "github"
+    },
+    "dotnet-design-pattern-review": {
+      "commit": "8d5f0a6ce22af2bf95525d1a547fc59793f5cf9e",
+      "computedHash": "8e89f460772cab69a3fc66afb2a46ad58cef5259254d84eefc1b696ef1d04b1e",
+      "skillPath": "skills/dotnet-design-pattern-review/SKILL.md",
+      "source": "github/awesome-copilot",
+      "sourceType": "github"
+    },
+    "dotnet-webapi": {
+      "commit": "1f140e794226d096eef7096b87bb28b4269da9a1",
+      "computedHash": "2aedc615b14b3027800a556a4bf0c28f28f21b09ffc7a546c3865f08a26b79b0",
+      "skillPath": "plugins/dotnet-aspnetcore/skills/dotnet-webapi/SKILL.md",
+      "source": "dotnet/skills",
+      "sourceType": "github"
+    },
+    "ef-core": {
+      "commit": "8d5f0a6ce22af2bf95525d1a547fc59793f5cf9e",
+      "computedHash": "da175ace68cad812da72bbc8222068ca07d5c8b01e840193bc91d7a5f951a2f8",
+      "skillPath": "skills/ef-core/SKILL.md",
+      "source": "github/awesome-copilot",
+      "sourceType": "github"
+    },
+    "find-skills": {
+      "commit": "fc1cc73bceaeba2ffa1d1d8f8a0096663f504c6b",
+      "computedHash": "7bc223e2aafbdbf6e50ea243ba6ef67fe432bb069ab439fea0390795dac0bf7f",
+      "skillPath": "skills/find-skills/SKILL.md",
+      "source": "vercel-labs/skills",
+      "sourceType": "github"
+    },
+    "tdd": {
+      "commit": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
+      "computedHash": "e3e0f78ff1c2d52ffefa0378baa1e80e129d359288cf9a56f4e59afcd2aac86c",
+      "skillPath": "skills/engineering/tdd/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
