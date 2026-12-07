@@ -1,0 +1,16 @@
+@Billing_HostAddress = http://localhost:5141
+
+### Get open API spec
+GET {{Billing_HostAddress}}/openapi/v1.json
+
+### Post some consumption
+POST {{Billing_HostAddress}}/consumption/
+Accept: application/json
+
+{
+    
+}
+
+### Get a bill
+GET {{Billing_HostAddress}}/bills/
+Accept: application/json
