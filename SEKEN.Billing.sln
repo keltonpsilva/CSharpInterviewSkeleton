@@ -2,6 +2,10 @@
 Microsoft Visual Studio Solution File, Format Version 12.00
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SEKEN.Billing", "SEKEN.Billing\SEKEN.Billing.csproj", "{224E604F-2442-4BA0-AB9D-0A56982AC1F7}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SEKEN.Billing.Unit.Tets", "SEKEN.Billing.Unit.Tets\SEKEN.Billing.Unit.Tets.csproj", "{DE591DFB-C837-4F27-8FCD-EB7177346CF8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SEKEN.Billing.Integration.Tests", "SEKEN.Billing.Integration.Tests\SEKEN.Billing.Integration.Tests.csproj", "{F1607599-E23A-411C-8DA6-9FE432B58410}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -12,5 +16,13 @@ Global
 		{224E604F-2442-4BA0-AB9D-0A56982AC1F7}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{224E604F-2442-4BA0-AB9D-0A56982AC1F7}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{224E604F-2442-4BA0-AB9D-0A56982AC1F7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DE591DFB-C837-4F27-8FCD-EB7177346CF8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DE591DFB-C837-4F27-8FCD-EB7177346CF8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DE591DFB-C837-4F27-8FCD-EB7177346CF8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DE591DFB-C837-4F27-8FCD-EB7177346CF8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F1607599-E23A-411C-8DA6-9FE432B58410}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F1607599-E23A-411C-8DA6-9FE432B58410}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F1607599-E23A-411C-8DA6-9FE432B58410}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F1607599-E23A-411C-8DA6-9FE432B58410}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal
