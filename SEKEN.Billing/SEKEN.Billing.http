@@ -4,13 +4,21 @@
 GET {{Billing_HostAddress}}/openapi/v1.json
 
 ### Post some consumption
-POST {{Billing_HostAddress}}/consumption/
+POST {{Billing_HostAddress}}/api/consumptions
 Accept: application/json
+Content-Type: application/json
 
 {
-    
+  "customerId": 1,
+  "amount": 125.5,
+  "startDate": "2026-01-01T00:00:00Z",
+  "endDate": "2026-01-31T23:59:59Z"
 }
 
 ### Get a bill
-GET {{Billing_HostAddress}}/bills/
+GET {{Billing_HostAddress}}/api/bills?customerId=1&startDate=2026-01-01T00:00:00Z&endDate=2026-01-31T23:59:59Z
+Accept: application/json
+
+### Get a bill - not found
+GET {{Billing_HostAddress}}/api/bills?customerId=999&startDate=2026-01-01T00:00:00Z&endDate=2026-01-31T23:59:59Z
 Accept: application/json
